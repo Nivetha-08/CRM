@@ -1,0 +1,926 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "clerkUserId": "user_xxx",  
+      "name": "Admin User",
+      "email": "admin@gmail.com",
+      "role": "admin",
+      "isActive": true,
+      "createdAt": "2026-01-01",
+      "permissions": [
+        "CUSTOMERS:CREATE",
+        "CUSTOMERS:READ",
+        "CUSTOMERS:UPDATE",
+        "CUSTOMERS:DELETE",
+        "LEADS:*",
+        "SALES:*",
+        "TASKS:*",
+        "REPORTS:*",
+        "USERS:*"
+      ]
+    },
+    {
+      "id": 2,
+      "clerkUserId": "user_xxx",
+      "name": "Anita Manager",
+      "email": "manager@gmail.com",
+      "role": "manager",
+      "isActive": true,
+      "createdAt": "2026-01-01",
+      "permissions": [
+        "CUSTOMERS:CREATE",
+        "CUSTOMERS:READ",
+        "CUSTOMERS:UPDATE",
+        "LEADS:CREATE",
+        "LEADS:READ",
+        "LEADS:UPDATE",
+        "SALES:CREATE",
+        "SALES:READ",
+        "SALES:UPDATE",
+        "TASKS:CREATE",
+        "TASKS:READ",
+        "TASKS:UPDATE",
+        "REPORTS:*"
+      ]
+    },
+    {
+      "id": 3,
+      "clerkUserId": "user_xxx",
+      "name": "Rahul Sales Rep",
+      "email": "sales1@gmail.com",
+      "role": "sales",
+      "isActive": true,
+      "createdAt": "2026-01-02",
+      "permissions": [
+        "CUSTOMERS:READ:OWN",
+        "CUSTOMERS:UPDATE:OWN",
+        "LEADS:READ:OWN",
+        "LEADS:UPDATE:OWN",
+        "SALES:READ:OWN",
+        "SALES:UPDATE:OWN",
+        "TASKS:READ:OWN",
+        "TASKS:UPDATE:OWN"
+      ]
+    },
+    {
+      "id": 4,
+      "clerkUserId": "user_xxx",
+      "name": "Vikram Sales Rep",
+      "email": "sales2@gmail.com",
+      "role": "sales",
+      "isActive": true,
+      "createdAt": "2026-01-02",
+      "permissions": [
+        "CUSTOMERS:READ:OWN",
+        "CUSTOMERS:UPDATE:OWN",
+        "LEADS:READ:OWN",
+        "LEADS:UPDATE:OWN",
+        "SALES:READ:OWN",
+        "SALES:UPDATE:OWN",
+        "TASKS:READ:OWN",
+        "TASKS:UPDATE:OWN"
+      ]
+    }
+  ],
+  "customers": [
+    {
+      "id": 1,
+      "name": "Arjun Kumar",
+      "email": "arjun.kumar@gmail.com",
+      "phone": "9876543210",
+      "company": "TechNova Pvt Ltd",
+      "address": "Bangalore, Karnataka",
+      "salesRep": "Rahul Sales Rep",
+      "createdAt": "2024-01-05"
+    },
+    {
+      "id": 2,
+      "name": "Priya Sharma",
+      "email": "priya.sharma@gmail.com",
+      "phone": "9876501234",
+      "company": "InnoSoft Solutions",
+      "address": "Chennai, Tamil Nadu",
+      "salesRep": "Vikram Sales Rep",
+      "createdAt": "2024-01-08"
+    },
+    {
+      "id": 3,
+      "name": "Rohit Mehta",
+      "email": "rohit.mehta@gmail.com",
+      "phone": "9898989898",
+      "company": "Cloudify Tech",
+      "address": "Mumbai, Maharashtra",
+      "salesRep": "Rahul Sales Rep",
+      "createdAt": "2024-01-12"
+    },
+    {
+      "id": 4,
+      "name": "Sneha Reddy",
+      "email": "sneha.reddy@gmail.com",
+      "phone": "9123456789",
+      "company": "NextGen IT",
+      "address": "Hyderabad, Telangana",
+      "salesRep": "Vikram Sales Rep",
+      "createdAt": "2024-01-15"
+    },
+    {
+      "id": 5,
+      "name": "Karthik Raj",
+      "email": "karthik.raj@gmail.com",
+      "phone": "9988776655",
+      "company": "DataSpark",
+      "address": "Coimbatore, Tamil Nadu",
+      "salesRep": "Rahul Sales Rep",
+      "createdAt": "2024-01-18"
+    },
+    {
+      "id": 6,
+      "name": "Ananya Singh",
+      "email": "ananya.singh@gmail.com",
+      "phone": "9090909090",
+      "company": "AI Works",
+      "address": "Pune, Maharashtra",
+      "salesRep": "Vikram Sales Rep",
+      "createdAt": "2024-01-20"
+    },
+    {
+      "id": 7,
+      "name": "Suresh Kumar",
+      "email": "suresh.k@gmail.com",
+      "phone": "9876123456",
+      "company": "SoftEdge",
+      "address": "Madurai, Tamil Nadu",
+      "salesRep": "Rahul Sales Rep",
+      "createdAt": "2024-01-22"
+    },
+    {
+      "id": 8,
+      "name": "Divya Patel",
+      "email": "divya.patel@gmail.com",
+      "phone": "9012345678",
+      "company": "WebSphere Solutions",
+      "address": "Ahmedabad, Gujarat",
+      "salesRep": "Vikram Sales Rep",
+      "createdAt": "2024-01-25"
+    },
+    {
+      "id": 9,
+      "name": "Manoj Verma",
+      "email": "manoj.verma@gmail.com",
+      "phone": "9555443322",
+      "company": "CodeCraft",
+      "address": "Delhi",
+      "salesRep": "Rahul Sales Rep",
+      "createdAt": "2024-01-28"
+    },
+    {
+      "id": 10,
+      "name": "Pooja Nair",
+      "email": "pooja.nair@gmail.com",
+      "phone": "9445566778",
+      "company": "Digital Wave",
+      "address": "Kochi, Kerala",
+      "salesRep": "Vikram Sales Rep",
+      "createdAt": "2024-02-01"
+    },
+    {
+      "id": 11,
+      "name": "Vijay Anand",
+      "email": "vijay.anand@gmail.com",
+      "phone": "9333444555",
+      "company": "SysCore",
+      "address": "Trichy, Tamil Nadu",
+      "salesRep": "Rahul Sales Rep",
+      "createdAt": "2024-02-04"
+    },
+    {
+      "id": 12,
+      "name": "Neha Joshi",
+      "email": "neha.joshi@gmail.com",
+      "phone": "9222333444",
+      "company": "BrightTech",
+      "address": "Indore, Madhya Pradesh",
+      "salesRep": "Vikram Sales Rep",
+      "createdAt": "2024-02-06"
+    },
+    {
+      "id": 13,
+      "name": "Hari Prasad",
+      "email": "hari.prasad@gmail.com",
+      "phone": "9888777666",
+      "company": "Infologic",
+      "address": "Vellore, Tamil Nadu",
+      "salesRep": "Rahul Sales Rep",
+      "createdAt": "2024-02-08"
+    },
+    {
+      "id": 14,
+      "name": "Meera Iyer",
+      "email": "meera.iyer@gmail.com",
+      "phone": "9777666555",
+      "company": "SmartApps",
+      "address": "Thanjavur, Tamil Nadu",
+      "salesRep": "Vikram Sales Rep",
+      "createdAt": "2024-02-10"
+    },
+    {
+      "id": 15,
+      "name": "Ajay Malhotra",
+      "email": "ajay.m@gmail.com",
+      "phone": "9666555444",
+      "company": "Enterprise Hub",
+      "address": "Gurgaon, Haryana",
+      "salesRep": "Rahul Sales Rep",
+      "createdAt": "2024-02-12"
+    },
+    {
+      "id": 16,
+      "name": "Rina Das",
+      "email": "rina.das@gmail.com",
+      "phone": "9555666777",
+      "company": "UI Masters",
+      "address": "Kolkata, West Bengal",
+      "salesRep": "Vikram Sales Rep",
+      "createdAt": "2024-02-14"
+    },
+    {
+      "id": 17,
+      "name": "Naveen Rao",
+      "email": "naveen.rao@gmail.com",
+      "phone": "9444333222",
+      "company": "DevSolutions",
+      "address": "Mysore, Karnataka",
+      "salesRep": "Rahul Sales Rep",
+      "createdAt": "2024-02-16"
+    },
+    {
+      "id": 18,
+      "name": "Shalini Gupta",
+      "email": "shalini.g@gmail.com",
+      "phone": "9333222111",
+      "company": "TechBridge",
+      "address": "Noida, Uttar Pradesh",
+      "salesRep": "Vikram Sales Rep",
+      "createdAt": "2024-02-18"
+    },
+    {
+      "id": 19,
+      "name": "Kiran Patel",
+      "email": "kiran.patel@gmail.com",
+      "phone": "9888999000",
+      "company": "AppZen",
+      "address": "Surat, Gujarat",
+      "salesRep": "Rahul Sales Rep",
+      "createdAt": "2024-02-20"
+    },
+    {
+      "id": 20,
+      "name": "Aishwarya Rao",
+      "email": "aishwarya.rao@gmail.com",
+      "phone": "9777888999",
+      "company": "NextByte",
+      "address": "Udupi, Karnataka",
+      "salesRep": "Vikram Sales Rep",
+      "createdAt": "2024-02-22"
+    }
+  ],
+  "leads": [
+    {
+      "id": 1,
+      "leadName": "Arjun Kumar",
+      "contactNumber": "9876543210",
+      "email": "arjun.kumar@gmail.com",
+      "source": "website",
+      "status": "new",
+      "assignedSalesRep": "Rahul Sales Rep"
+    },
+    {
+      "id": 2,
+      "leadName": "Sneha Reddy",
+      "contactNumber": "9845612378",
+      "email": "sneha.reddy@gmail.com",
+      "source": "call",
+      "status": "contacted",
+      "assignedSalesRep": "Vikram Sales Rep"
+    },
+    {
+      "id": 3,
+      "leadName": "Rohit Sharma",
+      "contactNumber": "9123456789",
+      "email": "rohit.sharma@gmail.com",
+      "source": "referral",
+      "status": "converted",
+      "assignedSalesRep": "Rahul Sales Rep"
+    },
+    {
+      "id": 4,
+      "leadName": "Priya Mehta",
+      "contactNumber": "9988776655",
+      "email": "priya.mehta@gmail.com",
+      "source": "website",
+      "status": "lost",
+      "assignedSalesRep": "Vikram Sales Rep"
+    },
+    {
+      "id": 5,
+      "leadName": "Karthik S",
+      "contactNumber": "9012345678",
+      "email": "karthik.s@gmail.com",
+      "source": "call",
+      "status": "new",
+      "assignedSalesRep": "Rahul Sales Rep"
+    },
+    {
+      "id": 6,
+      "leadName": "Divya Nair",
+      "contactNumber": "9345678123",
+      "email": "divya.nair@gmail.com",
+      "source": "referral",
+      "status": "contacted",
+      "assignedSalesRep": "Vikram Sales Rep"
+    },
+    {
+      "id": 7,
+      "leadName": "Suresh Patel",
+      "contactNumber": "9823456712",
+      "email": "suresh.patel@gmail.com",
+      "source": "website",
+      "status": "converted",
+      "assignedSalesRep": "Rahul Sales Rep"
+    },
+    {
+      "id": 8,
+      "leadName": "Ananya Das",
+      "contactNumber": "9871203456",
+      "email": "ananya.das@gmail.com",
+      "source": "call",
+      "status": "lost",
+      "assignedSalesRep": "Vikram Sales Rep"
+    },
+    {
+      "id": 9,
+      "leadName": "Manoj Singh",
+      "contactNumber": "9098765432",
+      "email": "manoj.singh@gmail.com",
+      "source": "website",
+      "status": "new",
+      "assignedSalesRep": "Rahul Sales Rep"
+    },
+    {
+      "id": 10,
+      "leadName": "Pooja Verma",
+      "contactNumber": "9966332211",
+      "email": "pooja.verma@gmail.com",
+      "source": "referral",
+      "status": "contacted",
+      "assignedSalesRep": "Vikram Sales Rep"
+    },
+    {
+      "id": 11,
+      "leadName": "Amit Joshi",
+      "contactNumber": "9812340098",
+      "email": "amit.joshi@gmail.com",
+      "source": "call",
+      "status": "converted",
+      "assignedSalesRep": "Rahul Sales Rep"
+    },
+    {
+      "id": 12,
+      "leadName": "Neha Kapoor",
+      "contactNumber": "9898989898",
+      "email": "neha.kapoor@gmail.com",
+      "source": "website",
+      "status": "lost",
+      "assignedSalesRep": "Vikram Sales Rep"
+    },
+    {
+      "id": 13,
+      "leadName": "Vikas Malhotra",
+      "contactNumber": "9001122334",
+      "email": "vikas.m@gmail.com",
+      "source": "referral",
+      "status": "new",
+      "assignedSalesRep": "Rahul Sales Rep"
+    },
+    {
+      "id": 14,
+      "leadName": "Swathi Iyer",
+      "contactNumber": "9877766554",
+      "email": "swathi.iyer@gmail.com",
+      "source": "call",
+      "status": "contacted",
+      "assignedSalesRep": "Vikram Sales Rep"
+    },
+    {
+      "id": 15,
+      "leadName": "Naveen Kumar",
+      "contactNumber": "9887654321",
+      "email": "naveen.kumar@gmail.com",
+      "source": "website",
+      "status": "converted",
+      "assignedSalesRep": "Rahul Sales Rep"
+    },
+    {
+      "id": 16,
+      "leadName": "Ritu Jain",
+      "contactNumber": "9123987654",
+      "email": "ritu.jain@gmail.com",
+      "source": "referral",
+      "status": "lost",
+      "assignedSalesRep": "Vikram Sales Rep"
+    },
+    {
+      "id": 17,
+      "leadName": "Harish Rao",
+      "contactNumber": "9011223344",
+      "email": "harish.rao@gmail.com",
+      "source": "call",
+      "status": "new",
+      "assignedSalesRep": "Rahul Sales Rep"
+    },
+    {
+      "id": 18,
+      "leadName": "Meena Thomas",
+      "contactNumber": "9345610098",
+      "email": "meena.thomas@gmail.com",
+      "source": "website",
+      "status": "contacted",
+      "assignedSalesRep": "Vikram Sales Rep"
+    },
+    {
+      "id": 19,
+      "leadName": "Sanjay Gupta",
+      "contactNumber": "9090909090",
+      "email": "sanjay.gupta@gmail.com",
+      "source": "referral",
+      "status": "converted",
+      "assignedSalesRep": "Rahul Sales Rep"
+    },
+    {
+      "id": 20,
+      "leadName": "Lavanya Rao",
+      "contactNumber": "9955667788",
+      "email": "lavanya.rao@gmail.com",
+      "source": "call",
+      "status": "lost",
+      "assignedSalesRep": "Vikram Sales Rep"
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Follow up with new website lead",
+      "description": "Call the new lead who submitted enquiry from website",
+      "dueDate": "2026-02-12",
+      "priority": "high",
+      "status": "pending",
+      "assignedUser": "Rahul Sales Rep"
+    },
+    {
+      "id": 2,
+      "title": "Prepare sales quotation",
+      "description": "Create quotation document for bulk order request",
+      "dueDate": "2026-02-13",
+      "priority": "medium",
+      "status": "pending",
+      "assignedUser": "Vikram Sales Rep"
+    },
+    {
+      "id": 3,
+      "title": "Client follow-up call",
+      "description": "Follow up call with converted customer for onboarding",
+      "dueDate": "2026-02-14",
+      "priority": "high",
+      "status": "completed",
+      "assignedUser": "Rahul Sales Rep"
+    },
+    {
+      "id": 4,
+      "title": "Update lead status",
+      "description": "Update CRM lead status after call discussion",
+      "dueDate": "2026-02-11",
+      "priority": "low",
+      "status": "completed",
+      "assignedUser": "Vikram Sales Rep"
+    },
+    {
+      "id": 5,
+      "title": "Send proposal email",
+      "description": "Send pricing proposal email to potential customer",
+      "dueDate": "2026-02-15",
+      "priority": "high",
+      "status": "pending",
+      "assignedUser": "Rahul Sales Rep"
+    },
+    {
+      "id": 6,
+      "title": "Verify customer documents",
+      "description": "Check uploaded KYC documents for accuracy",
+      "dueDate": "2026-02-16",
+      "priority": "medium",
+      "status": "pending",
+      "assignedUser": "Admin"
+    },
+    {
+      "id": 7,
+      "title": "Schedule product demo",
+      "description": "Arrange online demo session with interested client",
+      "dueDate": "2026-02-17",
+      "priority": "high",
+      "status": "pending",
+      "assignedUser": "Vikram Sales Rep"
+    },
+    {
+      "id": 8,
+      "title": "Close converted lead",
+      "description": "Mark lead as converted and create customer profile",
+      "dueDate": "2026-02-18",
+      "priority": "medium",
+      "status": "completed",
+      "assignedUser": "Rahul Sales Rep"
+    },
+    {
+      "id": 9,
+      "title": "Update CRM notes",
+      "description": "Add call notes and discussion summary in CRM",
+      "dueDate": "2026-02-12",
+      "priority": "low",
+      "status": "pending",
+      "assignedUser": "Vikram Sales Rep"
+    },
+    {
+      "id": 10,
+      "title": "Review sales pipeline",
+      "description": "Review current sales pipeline and bottlenecks",
+      "dueDate": "2026-02-19",
+      "priority": "medium",
+      "status": "pending",
+      "assignedUser": "Admin"
+    },
+    {
+      "id": 11,
+      "title": "Customer onboarding follow-up",
+      "description": "Follow up with newly onboarded customer",
+      "dueDate": "2026-02-20",
+      "priority": "high",
+      "status": "pending",
+      "assignedUser": "Rahul Sales Rep"
+    },
+    {
+      "id": 12,
+      "title": "Resolve customer query",
+      "description": "Resolve pricing and delivery related customer questions",
+      "dueDate": "2026-02-13",
+      "priority": "medium",
+      "status": "completed",
+      "assignedUser": "Vikram Sales Rep"
+    },
+    {
+      "id": 13,
+      "title": "Assign leads to sales reps",
+      "description": "Distribute new incoming leads among sales team",
+      "dueDate": "2026-02-21",
+      "priority": "high",
+      "status": "pending",
+      "assignedUser": "Admin"
+    },
+    {
+      "id": 14,
+      "title": "Prepare monthly sales report",
+      "description": "Compile and prepare monthly sales performance report",
+      "dueDate": "2026-02-22",
+      "priority": "medium",
+      "status": "pending",
+      "assignedUser": "Admin"
+    },
+    {
+      "id": 15,
+      "title": "Re-engage lost lead",
+      "description": "Call and re-engage previously lost lead",
+      "dueDate": "2026-02-23",
+      "priority": "low",
+      "status": "pending",
+      "assignedUser": "Rahul Sales Rep"
+    },
+    {
+      "id": 16,
+      "title": "Send payment reminder",
+      "description": "Send payment reminder email to customer",
+      "dueDate": "2026-02-24",
+      "priority": "high",
+      "status": "completed",
+      "assignedUser": "Vikram Sales Rep"
+    },
+    {
+      "id": 17,
+      "title": "Update customer address",
+      "description": "Update customer address details in CRM",
+      "dueDate": "2026-02-25",
+      "priority": "low",
+      "status": "pending",
+      "assignedUser": "Admin"
+    },
+    {
+      "id": 18,
+      "title": "Schedule follow-up meeting",
+      "description": "Schedule follow-up meeting with potential client",
+      "dueDate": "2026-02-26",
+      "priority": "medium",
+      "status": "pending",
+      "assignedUser": "Rahul Sales Rep"
+    },
+    {
+      "id": 19,
+      "title": "Verify order confirmation",
+      "description": "Verify order confirmation details with customer",
+      "dueDate": "2026-02-27",
+      "priority": "high",
+      "status": "completed",
+      "assignedUser": "Vikram Sales Rep"
+    },
+    {
+      "id": 20,
+      "title": "Cleanup inactive leads",
+      "description": "Identify and clean inactive leads from CRM",
+      "dueDate": "2026-02-28",
+      "priority": "low",
+      "status": "pending",
+      "assignedUser": "Admin"
+    }
+  ],
+  "sales": [
+    {
+      "id": 1,
+      "customerName": "TechNova Solutions",
+      "salesAmount": 45000,
+      "saleDate": "2026-01-10",
+      "paymentStatus": "paid",
+      "assignedSalesRep": "Rahul Sales Rep"
+    },
+    {
+      "id": 2,
+      "customerName": "Bright Future Pvt Ltd",
+      "salesAmount": 32000,
+      "saleDate": "2026-01-12",
+      "paymentStatus": "pending",
+      "assignedSalesRep": "Vikram Sales Rep"
+    },
+    {
+      "id": 3,
+      "customerName": "Alpha Corp",
+      "salesAmount": 78000,
+      "saleDate": "2026-01-15",
+      "paymentStatus": "paid",
+      "assignedSalesRep": "Rahul Sales Rep"
+    },
+    {
+      "id": 4,
+      "customerName": "Global Traders",
+      "salesAmount": 25000,
+      "saleDate": "2026-01-18",
+      "paymentStatus": "pending",
+      "assignedSalesRep": "Vikram Sales Rep"
+    },
+    {
+      "id": 5,
+      "customerName": "NextGen Enterprises",
+      "salesAmount": 91000,
+      "saleDate": "2026-01-20",
+      "paymentStatus": "paid",
+      "assignedSalesRep": "Rahul Sales Rep"
+    },
+    {
+      "id": 6,
+      "customerName": "Urban Retailers",
+      "salesAmount": 38000,
+      "saleDate": "2026-01-22",
+      "paymentStatus": "paid",
+      "assignedSalesRep": "Vikram Sales Rep"
+    },
+    {
+      "id": 7,
+      "customerName": "Skyline Industries",
+      "salesAmount": 67000,
+      "saleDate": "2026-01-25",
+      "paymentStatus": "pending",
+      "assignedSalesRep": "Rahul Sales Rep"
+    },
+    {
+      "id": 8,
+      "customerName": "Prime Logistics",
+      "salesAmount": 54000,
+      "saleDate": "2026-01-28",
+      "paymentStatus": "paid",
+      "assignedSalesRep": "Vikram Sales Rep"
+    },
+    {
+      "id": 9,
+      "customerName": "GreenField Organics",
+      "salesAmount": 29000,
+      "saleDate": "2026-02-01",
+      "paymentStatus": "pending",
+      "assignedSalesRep": "Rahul Sales Rep"
+    },
+    {
+      "id": 10,
+      "customerName": "Innova Tech",
+      "salesAmount": 86000,
+      "saleDate": "2026-02-03",
+      "paymentStatus": "paid",
+      "assignedSalesRep": "Vikram Sales Rep"
+    },
+    {
+      "id": 11,
+      "customerName": "Rapid Solutions",
+      "salesAmount": 47000,
+      "saleDate": "2026-02-05",
+      "paymentStatus": "paid",
+      "assignedSalesRep": "Rahul Sales Rep"
+    },
+    {
+      "id": 12,
+      "customerName": "Elite Services",
+      "salesAmount": 35000,
+      "saleDate": "2026-02-07",
+      "paymentStatus": "pending",
+      "assignedSalesRep": "Vikram Sales Rep"
+    },
+    {
+      "id": 13,
+      "customerName": "Vertex Systems",
+      "salesAmount": 99000,
+      "saleDate": "2026-02-09",
+      "paymentStatus": "paid",
+      "assignedSalesRep": "Rahul Sales Rep"
+    },
+    {
+      "id": 14,
+      "customerName": "Apex Marketing",
+      "salesAmount": 41000,
+      "saleDate": "2026-02-11",
+      "paymentStatus": "pending",
+      "assignedSalesRep": "Vikram Sales Rep"
+    },
+    {
+      "id": 15,
+      "customerName": "BlueWave Technologies",
+      "salesAmount": 73000,
+      "saleDate": "2026-02-13",
+      "paymentStatus": "paid",
+      "assignedSalesRep": "Rahul Sales Rep"
+    },
+    {
+      "id": 16,
+      "customerName": "SmartBuild Constructions",
+      "salesAmount": 58000,
+      "saleDate": "2026-02-15",
+      "paymentStatus": "paid",
+      "assignedSalesRep": "Vikram Sales Rep"
+    },
+    {
+      "id": 17,
+      "customerName": "Visionary Labs",
+      "salesAmount": 26000,
+      "saleDate": "2026-02-17",
+      "paymentStatus": "pending",
+      "assignedSalesRep": "Rahul Sales Rep"
+    },
+    {
+      "id": 18,
+      "customerName": "CoreX Solutions",
+      "salesAmount": 64000,
+      "saleDate": "2026-02-18",
+      "paymentStatus": "paid",
+      "assignedSalesRep": "Vikram Sales Rep"
+    },
+    {
+      "id": 19,
+      "customerName": "Nimbus Infotech",
+      "salesAmount": 82000,
+      "saleDate": "2026-02-20",
+      "paymentStatus": "pending",
+      "assignedSalesRep": "Rahul Sales Rep"
+    },
+    {
+      "id": 20,
+      "customerName": "OmniTech Corp",
+      "salesAmount": 56000,
+      "saleDate": "2026-02-22",
+      "paymentStatus": "paid",
+      "assignedSalesRep": "Vikram Sales Rep"
+    }
+  ],
+  "monthlySalesReports": [
+    {
+      "id": 1,
+      "month": "January",
+      "year": 2026,
+      "totalRevenue": 420000,
+      "totalSales": 8,
+      "paidAmount": 310000,
+      "pendingAmount": 110000
+    },
+    {
+      "id": 2,
+      "month": "February",
+      "year": 2026,
+      "totalRevenue": 560000,
+      "totalSales": 12,
+      "paidAmount": 450000,
+      "pendingAmount": 110000
+    },
+    {
+      "id": 3,
+      "month": "March",
+      "year": 2026,
+      "totalRevenue": 610000,
+      "totalSales": 14,
+      "paidAmount": 500000,
+      "pendingAmount": 110000
+    },
+    {
+      "id": 4,
+      "month": "April",
+      "year": 2026,
+      "totalRevenue": 480000,
+      "totalSales": 10,
+      "paidAmount": 360000,
+      "pendingAmount": 120000
+    },
+    {
+      "id": 5,
+      "month": "May",
+      "year": 2026,
+      "totalRevenue": 700000,
+      "totalSales": 16,
+      "paidAmount": 620000,
+      "pendingAmount": 80000
+    }
+  ],
+  "salesRepPerformance": [
+    {
+      "id": 1,
+      "salesRep": "Rahul Sales Rep",
+      "totalDeals": 18,
+      "totalRevenue": 980000,
+      "paidRevenue": 820000,
+      "pendingRevenue": 160000
+    },
+    {
+      "id": 2,
+      "salesRep": "Vikram Sales Rep",
+      "totalDeals": 16,
+      "totalRevenue": 790000,
+      "paidRevenue": 650000,
+      "pendingRevenue": 140000
+    }
+  ],
+  "leadConversionSummary": [
+    {
+      "id": 1,
+      "month": "January",
+      "year": 2026,
+      "totalLeads": 40,
+      "convertedLeads": 14,
+      "lostLeads": 10,
+      "conversionRate": 35
+    },
+    {
+      "id": 2,
+      "month": "February",
+      "year": 2026,
+      "totalLeads": 55,
+      "convertedLeads": 22,
+      "lostLeads": 15,
+      "conversionRate": 40
+    },
+    {
+      "id": 3,
+      "month": "March",
+      "year": 2026,
+      "totalLeads": 60,
+      "convertedLeads": 27,
+      "lostLeads": 18,
+      "conversionRate": 45
+    },
+    {
+      "id": 4,
+      "month": "April",
+      "year": 2026,
+      "totalLeads": 48,
+      "convertedLeads": 19,
+      "lostLeads": 14,
+      "conversionRate": 39
+    },
+    {
+      "id": 5,
+      "month": "May",
+      "year": 2026,
+      "totalLeads": 70,
+      "convertedLeads": 35,
+      "lostLeads": 20,
+      "conversionRate": 50
+    }
+  ]
+}
